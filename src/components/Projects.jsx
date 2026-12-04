@@ -120,7 +120,7 @@ function Projects() {
           />
           <Card
             title="Weighted Stream Cache Engine"
-            description="A C++20 cache engine that models seven-slot cache reuse as a minimum-cost flow problem to find an offline-optimal caching strategy, checked against an independent Python verifier."
+            description="A C++20 cache engine that models seven-slot cache reuse as a minimum-cost flow problem to find an offline-optimal caching strategy, checked against an independent verifier."
             link="https://github.com/TejasKakani/weighted-stream-cache"
           />
           <Card
